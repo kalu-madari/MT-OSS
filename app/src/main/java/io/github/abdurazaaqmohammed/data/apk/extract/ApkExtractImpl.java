@@ -81,12 +81,12 @@ public final class ApkExtractImpl implements ApkExtractPort {
                 if (dir.exists() || dir.mkdirs()) return dir;
             }
             String base = UiPrefs.appPathDir(appContext,
-                    new File(Environment.getExternalStorageDirectory(), "MP Manager").getAbsolutePath());
+                    new File(Environment.getExternalStorageDirectory(), "MT-OSS").getAbsolutePath());
             File dir = new File(base, "Extracted APKs");
             if (dir.exists() || dir.mkdirs()) return dir;
         } catch (Exception ignored) {
         }
-        File appFolder = new File(new File(Environment.getExternalStorageDirectory(), "MP Manager"),
+        File appFolder = new File(new File(Environment.getExternalStorageDirectory(), "MT-OSS"),
                 "Extracted APKs");
         return appFolder.exists() || appFolder.mkdirs()
                 ? appFolder : new File(Environment.getExternalStorageDirectory(), "Download");
