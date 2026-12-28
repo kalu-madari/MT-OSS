@@ -150,7 +150,7 @@ public class FtpController {
 
         // This is very important to have notification so user remember that the FTP server is running and can stop it easily and should be shown always not just if dialog or app closed
         Intent serviceIntent = new Intent(activity, FtpForegroundService.class);
-        serviceIntent.putExtra("io.github.abdurazaaqmohammed.MPManager.ip", ipString);
+        serviceIntent.putExtra("com.mt.oss.ip", ipString);
 
         String start = activity.rss.getString(R.string.start);
         String stop = activity.rss.getString(R.string.stop);

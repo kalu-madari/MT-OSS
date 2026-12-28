@@ -23,7 +23,7 @@ import io.github.abdurazaaqmohammed.util.misc.AppExecutors;
 
 /** User-started foreground service that keeps the HTTP file server alive. */
 public final class HttpFileServerService extends Service {
-    public static final String ACTION_STOP = "io.github.abdurazaaqmohammed.MPManager.HTTP_FILE_SERVER_STOP";
+    public static final String ACTION_STOP = "com.mt.oss.HTTP_FILE_SERVER_STOP";
 
     private static final String CHANNEL_ID = "HttpFileServerChannel";
     private static final int NOTIFICATION_ID = 39;

@@ -427,7 +427,7 @@ public class MarkdownPreviewActivity extends BaseActivity {
         }
         try {
             Uri uri = FileProvider.getUriForFile(this,
-                    "io.github.abdurazaaqmohammed.MPManager.provider", target);
+                    io.github.abdurazaaqmohammed.MPManager.BuildConfig.APPLICATION_ID + ".provider", target);
             startActivity(Intent.createChooser(new Intent(Intent.ACTION_VIEW)
                             .setDataAndType(uri, "text/markdown")
                             .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION),

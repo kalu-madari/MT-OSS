@@ -31,11 +31,11 @@ public class FtpForegroundService extends Service {
         Intent stopIntent = new Intent(this, StopReceiver.class);
         PendingIntent stopPendingIntent = PendingIntent.getBroadcast(this, 0, stopIntent, PendingIntent.FLAG_IMMUTABLE);
 
-        String ip = intent.getStringExtra("io.github.abdurazaaqmohammed.MPManager.ip");
+        String ip = intent.getStringExtra("com.mt.oss.ip");
         if (ip == null) ip = "";
 
         Intent copyIntent = new Intent(this, CopyReceiver.class);
-        copyIntent.putExtra("io.github.abdurazaaqmohammed.MPManager.ip", ip);
+        copyIntent.putExtra("com.mt.oss.ip", ip);
         PendingIntent copyPendingIntent = PendingIntent.getBroadcast(this, 1, copyIntent, PendingIntent.FLAG_IMMUTABLE);
 
 

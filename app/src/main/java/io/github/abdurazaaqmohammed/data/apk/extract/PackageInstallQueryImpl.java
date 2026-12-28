@@ -50,7 +50,7 @@ import io.github.abdurazaaqmohammed.utils.LegacyUtils;
 public final class PackageInstallQueryImpl implements PackageInstallQueryPort {
 
     private static final String FILE_PROVIDER_AUTHORITY =
-            "io.github.abdurazaaqmohammed.MPManager.provider";
+            io.github.abdurazaaqmohammed.MPManager.BuildConfig.APPLICATION_ID + ".provider";
 
     private final Context appContext;
 

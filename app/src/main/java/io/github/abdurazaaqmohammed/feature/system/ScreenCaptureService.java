@@ -14,9 +14,9 @@ import io.github.abdurazaaqmohammed.MPManager.R;
 public class ScreenCaptureService extends Service {
 
     public static final String ACTION_START =
-            "io.github.abdurazaaqmohammed.MPManager.action.SCREEN_CAPTURE_START";
+            "com.mt.oss.action.SCREEN_CAPTURE_START";
     public static final String ACTION_STOP =
-            "io.github.abdurazaaqmohammed.MPManager.action.SCREEN_CAPTURE_STOP";
+            "com.mt.oss.action.SCREEN_CAPTURE_STOP";
 
     private static final String CHANNEL_ID = "screen_capture";
     private static final int NOTIF_ID = 4201;

@@ -71,7 +71,7 @@ public class LogcatService extends Service implements LogcatReader.Listener, Cra
     public static final String PREF_CRASH_JAVA = "logcat_collect_java";
     public static final String PREF_CRASH_JNI = "logcat_collect_jni";
     public static final String PREF_CRASH_ANR = "logcat_collect_anr";
-    public static final String ACTION_STOP = "io.github.abdurazaaqmohammed.MPManager.LOGCAT_STOP";
+    public static final String ACTION_STOP = "com.mt.oss.LOGCAT_STOP";
 
     /** Intent extra (int, 1 = crashes tab) shared by the service notifications and the activity. */
     public static final String EXTRA_TAB = "logcat_tab";

@@ -25,7 +25,7 @@ public class CopyReceiver extends BroadcastReceiver {
 
     @Override
     public void onReceive(Context context, Intent intent) {
-        String ip = intent.getStringExtra("io.github.abdurazaaqmohammed.MPManager.ip");
+        String ip = intent.getStringExtra("com.mt.oss.ip");
         ((ClipboardManager) context.getSystemService(Context.CLIPBOARD_SERVICE)).setText(ip);
         feedback((AppCompatActivity) context, R.string.copied);
     }

@@ -26,7 +26,7 @@ android {
         abortOnError = false
     }
     defaultConfig {
-        applicationId "io.github.abdurazaaqmohammed.MPManager"
+        applicationId "com.mt.oss"
         minSdk 23
         targetSdk 37
         multiDexEnabled true

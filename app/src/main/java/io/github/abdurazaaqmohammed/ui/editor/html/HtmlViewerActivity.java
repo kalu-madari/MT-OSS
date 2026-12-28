@@ -366,7 +366,7 @@ public class HtmlViewerActivity extends BaseActivity {
     private void openExternally() {
         try {
             Uri uri = FileProvider.getUriForFile(this,
-                    "io.github.abdurazaaqmohammed.MPManager.provider", file);
+                    io.github.abdurazaaqmohammed.MPManager.BuildConfig.APPLICATION_ID + ".provider", file);
             openInExternalApp(uri);
         } catch (Exception e) {
             new ErrorUtil(this).showError(e);

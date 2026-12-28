@@ -64,7 +64,7 @@ public class ShizukuFileService extends IFileService.Stub {
 
     /** Broadcast action that receives this session's commit result. */
     private static final String RESULT_ACTION_PREFIX =
-            "io.github.abdurazaaqmohammed.MPManager.SESSION_RESULT_";
+            "com.mt.oss.SESSION_RESULT_";
 
     private static final Pattern ALLOWED =
             Pattern.compile("^/storage/emulated/\\d+/Android/(data|obb|media)(/.*)?$");

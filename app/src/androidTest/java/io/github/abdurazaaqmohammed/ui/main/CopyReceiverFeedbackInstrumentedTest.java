@@ -109,7 +109,7 @@ public class CopyReceiverFeedbackInstrumentedTest {
 
     @Test public void receiveShowsCopiedFeedback() throws Exception {
         Intent intent = new Intent().putExtra(
-                "io.github.abdurazaaqmohammed.MPManager.ip", "probe-copy-receiver-ip");
+                "com.mt.oss.ip", "probe-copy-receiver-ip");
         instrumentation.runOnMainSync(() -> new CopyReceiver().onReceive(host, intent));
         pollUntil(() -> findTextInHost(context.getString(R.string.copied)) != null,
                 "Copied feedback shown");

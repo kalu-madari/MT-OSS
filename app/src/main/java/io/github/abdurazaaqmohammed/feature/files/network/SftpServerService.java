@@ -24,7 +24,7 @@ import io.github.abdurazaaqmohammed.util.misc.AppExecutors;
 
 /** User-controlled foreground service that keeps the SFTP listener alive while the app is backgrounded. */
 public final class SftpServerService extends Service {
-    public static final String ACTION_STOP = "io.github.abdurazaaqmohammed.MPManager.SFTP_STOP";
+    public static final String ACTION_STOP = "com.mt.oss.SFTP_STOP";
 
     private static final String CHANNEL_ID = "SftpServerChannel";
     private static final int NOTIFICATION_ID = 38;
